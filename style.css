@@ -1,0 +1,146 @@
+:root {
+  --primary: #2f6f4f;
+  --primary-dark: #1d4f36;
+  --accent: #78b96d;
+  --cream: #f7f4eb;
+  --text: #243528;
+  --muted: #6b7a6b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: var(--text);
+  background: linear-gradient(180deg, #fbfaf6 0%, var(--cream) 100%);
+  line-height: 1.6;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.navbar {
+  background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 100%);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+}
+
+.navbar-brand,
+.navbar-nav .nav-link {
+  color: #fff !important;
+  font-weight: 600;
+}
+
+.navbar-brand img {
+  object-fit: cover;
+  border: 2px solid rgba(255, 255, 255, 0.7);
+}
+
+.hero-section {
+  padding: 6rem 0;
+  background: linear-gradient(135deg, rgba(47, 111, 79, 0.95), rgba(120, 185, 109, 0.92));
+  color: #fff;
+}
+
+.hero-section .eyebrow,
+.section .eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.25em;
+  font-size: 0.8rem;
+  font-weight: 700;
+  opacity: 0.8;
+}
+
+.hero-card,
+.info-card,
+.form-card,
+.plant-card,
+.feature-card,
+.quiz-card {
+  background: #fff;
+  border-radius: 1.25rem;
+  box-shadow: 0 12px 30px rgba(36, 53, 40, 0.08);
+}
+
+.hero-card {
+  padding: 2rem;
+  color: var(--text);
+}
+
+.section {
+  padding: 5rem 0;
+}
+
+.bg-soft {
+  background: rgba(255, 255, 255, 0.65);
+}
+
+.section-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--primary-dark);
+}
+
+.plant-card {
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.plant-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 38px rgba(36, 53, 40, 0.12);
+}
+
+.plant-card img {
+  height: 240px;
+  width: 100%;
+  object-fit: cover;
+}
+
+.feature-card {
+  padding: 1.6rem;
+  height: 100%;
+}
+
+.quiz-card {
+  padding: 1.5rem;
+  height: 100%;
+}
+
+.quiz-card .badge {
+  background: rgba(120, 185, 109, 0.18);
+  color: var(--primary);
+}
+
+.info-card {
+  padding: 1.8rem;
+  height: 100%;
+}
+
+.form-card {
+  padding: 1.5rem;
+}
+
+.btn-primary {
+  background-color: var(--primary);
+  border-color: var(--primary);
+}
+
+.btn-primary:hover {
+  background-color: var(--primary-dark);
+  border-color: var(--primary-dark);
+}
+
+.footer {
+  background: var(--primary-dark);
+  color: #fff;
+  padding: 1.5rem 0;
+}
+
+.footer a {
+  color: #fff;
+}

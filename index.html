@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Blooming Oasis | Home</title>
+    <!-- Standard Bootstrap 5 CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/jfif" href="pic2.jfif">
+  </head>
+  <body>
+
+    <!-- Requirement 2 & 9: Full container navbar & linking -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-success sticky-top">
+      <div class="container">
+        <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="index.html">
+          <img src="pic2.jfif" alt="Logo" class="rounded-circle" width="35" height="35">
+          <span>Blooming Oasis</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav me-auto ms-lg-3">
+            <li class="nav-item"><a class="nav-link active" href="index.html">HOME</a></li>
+            <li class="nav-item"><a class="nav-link" href="product.html">PRODUCT</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">ABOUT US</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">CONTACT</a></li>
+          </ul>
+          <!-- Requirement 7: Current Date & Time display -->
+          <span id="datetime" class="text-white small font-monospace fw-bold"></span>
+        </div>
+      </div>
+    </nav>
+
+    <main class="container py-5">
+      
+      <!-- Requirement 1.a.i: Plant Matchmaker Quiz -->
+      <section class="mb-5">
+        <div class="text-center mb-4">
+          <h2 class="text-success fw-bold">Plant Matchmaker</h2>
+          <p class="text-muted">Answer options below to find your perfect indoor plant!</p>
+        </div>
+
+        <div class="card p-4 border-0 shadow-sm bg-light">
+          <form>
+            <div class="row g-3">
+              <div class="col-md-4">
+                <label class="form-label fw-semibold">Sunlight Preference</label>
+                <select class="form-select">
+                  <option>Low Light / Shade</option>
+                  <option selected>Bright Indirect Light</option>
+                  <option>Direct Sunlight</option>
+                </select>
+              </div>
+              <div class="col-md-4">
+                <label class="form-label fw-semibold">Care Level</label>
+                <select class="form-select">
+                  <option>Beginner / Easy Care</option>
+                  <option>Moderate Attention</option>
+                  <option>Expert Level</option>
+                </select>
+              </div>
+              <div class="col-md-4">
+                <label class="form-label fw-semibold">Pet Friendliness</label>
+                <select class="form-select">
+                  <option>Pet-Safe Only</option>
+                  <option>Non-Pet Safe OK</option>
+                </select>
+              </div>
+            </div>
+            <div class="text-center mt-4">
+              <button type="button" class="btn btn-success px-4">Find My Plant</button>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <!-- Requirement 1.a.ii: Collage of vibrant plant photos -->
+      <section class="mb-5">
+        <h3 class="text-success mb-3 text-center">Vibrant Plant Gallery</h3>
+        <div class="row g-3">
+          <div class="col-6 col-md-3">
+            <img src="pic 1.webp" class="img-fluid rounded shadow-sm" alt="Plant 1" style="height:200px; width:100%; object-fit:cover;">
+          </div>
+          <div class="col-6 col-md-3">
+            <img src="pic2.jfif" class="img-fluid rounded shadow-sm" alt="Plant 2" style="height:200px; width:100%; object-fit:cover;">
+          </div>
+          <div class="col-6 col-md-3">
+            <img src="pic 3.webp" class="img-fluid rounded shadow-sm" alt="Plant 3" style="height:200px; width:100%; object-fit:cover;">
+          </div>
+          <div class="col-6 col-md-3">
+            <img src="pic 4.jfif" class="img-fluid rounded shadow-sm" alt="Plant 4" style="height:200px; width:100%; object-fit:cover;">
+          </div>
+        </div>
+      </section>
+
+      <!-- Requirement 1.a.iii: Popular Houseplants -->
+      <section class="mb-5">
+        <h3 class="text-success mb-4 text-center">Popular Houseplants</h3>
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4">
+          <div class="col">
+            <div class="card h-100 border-0 shadow-sm">
+              <img src="pic 1.webp" class="card-img-top" alt="Monstera" style="height: 200px; object-fit: cover;">
+              <div class="card-body">
+                <h5 class="card-title text-success">Monstera</h5>
+                <p class="card-text text-muted small">Bold statement plant with split leaves and simple care needs.</p>
+                <a href="product.html" class="btn btn-outline-success btn-sm w-100">View Product</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="card h-100 border-0 shadow-sm">
+              <img src="pic2.jfif" class="card-img-top" alt="Snake Plant" style="height: 200px; object-fit: cover;">
+              <div class="card-body">
+                <h5 class="card-title text-success">Snake Plant</h5>
+                <p class="card-text text-muted small">Hardy, clean aesthetic plant perfect for indoor spaces.</p>
+                <a href="product.html" class="btn btn-outline-success btn-sm w-100">View Product</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="card h-100 border-0 shadow-sm">
+              <img src="pic 3.webp" class="card-img-top" alt="Pothos" style="height: 200px; object-fit: cover;">
+              <div class="card-body">
+                <h5 class="card-title text-success">Golden Pothos</h5>
+                <p class="card-text text-muted small">Fast-growing trailing vine that tolerates low-light corners.</p>
+                <a href="product.html" class="btn btn-outline-success btn-sm w-100">View Product</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="card h-100 border-0 shadow-sm">
+              <img src="pic 4.jfif" class="card-img-top" alt="Peace Lily" style="height: 200px; object-fit: cover;">
+              <div class="card-body">
+                <h5 class="card-title text-success">Peace Lily</h5>
+                <p class="card-text text-muted small">Soothing bloom plant that thrives in moderate ambient light.</p>
+                <a href="product.html" class="btn btn-outline-success btn-sm w-100">View Product</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Requirement 1.a.iii: Curated Collections & Plant Care Guides -->
+      <section class="mb-5">
+        <div class="row g-4">
+          <div class="col-md-6">
+            <div class="border rounded p-4 bg-white h-100 shadow-sm">
+              <h4 class="text-success">Curated Collections</h4>
+              <p class="text-muted mb-3">Check out themed plant sets tailored for living rooms, work offices, and bedroom setups.</p>
+              <a href="product.html" class="btn btn-sm btn-success">Browse Collections</a>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="border rounded p-4 bg-white h-100 shadow-sm">
+              <h4 class="text-success">Plant Care Guides</h4>
+              <p class="text-muted mb-3">Discover tips on proper watering routines, light setup, and seasonal repotting techniques.</p>
+              <a href="about.html" class="btn btn-sm btn-outline-success">Read Care Guides</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Bottom Links -->
+      <section class="row g-4 mb-4">
+        <div class="col-sm-6">
+          <div class="card border-0 bg-light p-3">
+            <h5>Looking for specific advice?</h5>
+            <p class="text-muted small">Get real-time answers from our plant specialist on the contact page.</p>
+            <a href="contact.html" class="btn btn-success">Chat With Specialist</a>
+          </div>
+        </div>
+        <div class="col-sm-6">
+          <div class="card border-0 bg-light p-3">
+            <h5>About Blooming Oasis</h5>
+            <p class="text-muted small">Learn more about our eco-friendly packaging and plant sourcing principles.</p>
+            <a href="about.html" class="btn btn-outline-success">Our Mission</a>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="bg-dark text-white py-3">
+      <div class="container d-flex flex-column flex-sm-row justify-content-between align-items-center">
+        <p class="mb-0 small">© 2026 Blooming Oasis. All rights reserved.</p>
+        <div>
+          <a href="contact.html" class="text-white text-decoration-none me-3 small">Contact Us</a>
+          <a href="about.html" class="text-white text-decoration-none small">About Us</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Requirement 7 Script (Date & Time) -->
+    <script>
+      function showDateTime() {
+        const dateElement = document.getElementById('datetime');
+        if (dateElement) {
+          dateElement.textContent = new Date().toLocaleString();
+        }
+      }
+      setInterval(showDateTime, 1000);
+      showDateTime();
+    </script>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

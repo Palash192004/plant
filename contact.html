@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Blooming Oasis | Contact</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-dark">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+          <img src="pic2.jfif" alt="Blooming Oasis logo" class="rounded-circle" width="40" height="40">
+          <span>Blooming Oasis</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="product.html">Product</a></li>
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="contact.html">Contact</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About us</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <main class="section">
+      <div class="container">
+        <div class="text-center mb-5">
+          <p class="eyebrow">Contact us</p>
+          <h1 class="section-title">Let’s talk plants</h1>
+          <p class="text-muted">Need help choosing a houseplant or care advice? We are here for you.</p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-lg-6">
+            <div class="form-card h-100">
+              <h3 class="fw-semibold mb-3">Live chat with a plant specialist</h3>
+              <div class="p-3 bg-light rounded border mb-3" style="height: 220px; overflow-y: auto;">
+                <p class="mb-2"><strong>Specialist:</strong> Hello! How can I help you with your plants today?</p>
+              </div>
+              <div class="input-group">
+                <input type="text" class="form-control" placeholder="Ask a question...">
+                <button class="btn btn-success" type="button">Send</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="form-card h-100">
+              <h3 class="fw-semibold mb-3">General inquiries</h3>
+              <form id="contactForm">
+                <div class="mb-3">
+                  <label for="userEmail" class="form-label">Email address</label>
+                  <input type="email" class="form-control" id="userEmail" placeholder="name@example.com" required>
+                </div>
+                <div class="mb-3">
+                  <label for="userMessage" class="form-label">Message</label>
+                  <textarea class="form-control" id="userMessage" rows="4" placeholder="Write your message here..." required></textarea>
+                </div>
+                <button type="submit" class="btn btn-success w-100">Submit</button>
+              </form>
+            </div>
+          </div>
+        </div>
+
+        <div class="text-center mt-5 pt-4 border-top">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3651.259624645422!2d90.41160265140081!3d23.77376746660884!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755c78326758e59%3A0x998d1b50cc10830!2sShahid%20Dr.%20Fazle%20Rabbi%20Park!5e0!3m2!1sen!2sbd!4v1784882073373!5m2!1sen!2sbd" width="260" height="180" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+          <h5 class="mt-4 mb-3">Follow our social pages</h5>
+          <a href="https://instagram.com" target="_blank" class="btn btn-outline-dark btn-sm me-2"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://facebook.com" target="_blank" class="btn btn-outline-dark btn-sm me-2"><i class="fa-brands fa-facebook"></i></a>
+          <a href="https://pinterest.com" target="_blank" class="btn btn-outline-dark btn-sm"><i class="fa-brands fa-pinterest"></i></a>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+        <p class="mb-0">© 2026 Blooming Oasis. All rights reserved.</p>
+        <div class="d-flex gap-3">
+          <a href="contact.html" class="text-decoration-none">Contact</a>
+          <a href="about.html" class="text-decoration-none">About</a>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById('contactForm').addEventListener('submit', function (event) {
+        event.preventDefault();
+        alert('Thank you! Your message has been sent successfully.');
+        this.reset();
+      });
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>
